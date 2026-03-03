@@ -1,0 +1,21 @@
+IP: 192.168.1.39 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.208 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.221 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Permanent Block | Repeat Count: 2
+IP: 192.168.1.32 | Threat: Brute Force Attack | Risk: 0.85 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Permanent Block | Repeat Count: 3
+IP: 192.168.1.106 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.233 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.78 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Permanent Block | Repeat Count: 2
+IP: 192.168.1.97 | Threat: Brute Force Attack | Risk: 0.85 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Permanent Block | Repeat Count: 3
+IP: 192.168.1.90 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.81 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.145 | Threat: Suspicious Activity | Risk: 0.6 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Permanent Block | Repeat Count: 2
+IP: 192.168.1.57 | Threat: Brute Force Attack | Risk: 0.85 | Action: Temporary Block | Repeat Count: 1
+IP: 192.168.1.99 | Threat: DDoS Attack | Risk: 1.0 | Action: Permanent Block | Repeat Count: 3
